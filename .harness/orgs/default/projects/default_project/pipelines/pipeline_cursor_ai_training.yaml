@@ -28,11 +28,7 @@ pipeline:
 
               python3 -m pip install --upgrade pip\r
 
-              if [ -f requirements.txt ]; then\r
-
-              \  python3 -m pip install -r requirements.txt\r
-
-              fi\r
+              python3 -m pip install -r requirements.txt\r
 
               python3 -m pip install pytest-cov"
         - id: testLinux
